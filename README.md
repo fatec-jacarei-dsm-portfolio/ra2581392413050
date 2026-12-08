@@ -14,7 +14,7 @@
 
 ## Pitch de apresentação
 
-[Assistir ao Pitch de Apresentação](https://youtu.be/7bRLks3xBxQ)
+[Assistir ao Pitch de Apresentação](https://youtu.be/lIRQ0jwFOJY)
 
 ## Sobre
 
@@ -49,5 +49,5 @@ O projeto também reúne experiências de desenvolvimento de software, aplicaç�
 
 ## Contatos
 
-- **GitHub:** [AndreHVentura](https://github.com/AndreHVentura)
+- **GitHub:** [AndreHVentura](https://github.com/andremc331)
 - **LinkedIn:** [Adicionar perfil do LinkedIn](https://www.linkedin.com/in/andre-decarvalho/)
